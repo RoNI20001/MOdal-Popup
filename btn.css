@@ -1,0 +1,148 @@
+
+.rite1 button,
+.project4 button{
+    margin-right: 32px;
+    height: 42px;
+    width: 90px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    font-size: 15px;
+    background: #e9e9e9;
+}
+.rite1 button{
+    margin-left: 32px;
+}
+.Popups3 .actions,
+.Popups1 .actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.Popups2 .actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.models1 .actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.models9 .actions,
+.models8 .actions,
+.models7 .actions,
+.models6 .actions,
+.models5 .actions,
+.models4 .actions,
+.models3 .actions,
+.models2 .actions{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+.models6 .actions{
+    justify-content: flex-start;
+}
+.Popups3 .actions .btn,
+.Popups2 .actions .btn,
+.Popups1 .actions .btn,
+.models3 .actions .btn,
+.models4 .actions .btn,
+.models5 .actions .btn,
+.models6 .actions .btn,
+.models7 .actions .btn,
+.models8 .actions .btn,
+.models9 .actions .btn,
+.models2 .actions .btn,
+.models1 .actions .btn {
+    height:48px ;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid #000000;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #fff;
+}
+.Popups3 .actions .btn,
+.Popups2 .actions .btn,
+.Popups1 .actions .btn{
+    width: 180px;
+}
+.models2 .actions .btn,
+.models1 .actions .btn {
+    width: 280px;
+}
+.models3 .actions .btn{
+width: 155px;
+}
+.models9 .actions .btn,
+.models8 .actions .btn,
+.models7 .actions .btn,
+.models4 .actions .btn,
+.models5 .actions .btn,
+.models6 .actions .btn{
+    width: 160px;
+}
+.Popups3 .actions .btn.Nope,
+.Popups1 .actions .btn.reject,
+.models9 .actions .btn.reject,
+.models8 .actions .btn.reject,
+.models7 .actions .btn.reject,
+.models6 .actions .btn.reject,
+.models5 .actions .btn.reject,
+.models4 .actions .btn.reject,
+.models3 .actions .btn.reject,
+.models2 .actions .btn.reject,
+.models1 .actions .btn.reject {
+    border: 1px solid #000000;
+    transition: all 0.2s ease;
+}
+.Popups3 .actions .btn:hover, 
+.Popups1 .actions .btn:hover,
+.models9 .actions .btn:hover,
+.models8 .actions .btn:hover,
+.models1 .actions .btn:hover,
+.models7 .actions .btn:hover,
+.models6 .actions .btn:hover,
+.models5 .actions .btn:hover,
+.models4 .actions .btn:hover,
+.models3 .actions .btn:hover{
+    border: 1px solid #000000;
+    background: #000;
+    color: #fff;
+}
+.Popups3 .actions .btn.agree,
+.Popups2 .actions .btn.Continue,
+.Popups1 .actions .btn.accept,
+.models9 .actions .btn.Subscribe,
+.models8 .actions .btn.Subscribe,
+.models7 .actions .btn.changes,
+.models6 .actions .btn.changes,
+.models5 .actions .btn.changes,
+.models4 .actions .btn.changes,
+.models3 .actions .btn.accept,
+.models2 .actions .btn.Thanks,
+.models1 .actions .btn.accept {
+    background: #000;
+    color: #fff;
+    transition: all 0.2s ease;
+}
+.Popups1 .actions .btn.accept:hover,
+.Popups2 .actions .btn.Continue:hover,
+.Popups3 .actions .btn.agree:hover,
+.models1 .actions .btn.accept:hover,
+.models2 .actions .btn.Thanks:hover,
+.models3 .actions .btn.accept:hover,
+.models4 .actions .btn.changes:hover,
+.models5 .actions .btn.changes:hover,
+.models9 .actions .btn.Subscribe:hover,
+.models8 .actions .btn.Subscribe:hover,
+.models7 .actions .btn.changes:hover,
+.models6 .actions .btn.changes:hover{
+    background: #fff;
+    color: #000;
+}

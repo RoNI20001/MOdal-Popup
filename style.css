@@ -1,0 +1,645 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffffff;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.succes1,
+.succes2,
+.project1,
+.project2,
+.project3,
+.project4,
+.rite1,
+.rite2,
+.rite3,
+.Popups1,
+.Popups2,
+.Popups3,
+.models1,
+.models2,
+.models3,
+.models4,
+.models5,
+.models6,
+.models7,
+.models8,
+.models9{
+    padding: 32px;
+    margin: 30px 0px 0px 30px;
+    border-radius: 16px;
+    border: 2px solid#DDDDDD ;
+    box-shadow: rgba(0, 0, 0, 0.2) 7px 7px 10px;
+}
+.succes2,
+.succes1{
+    display: flex;
+    align-items: flex-start;
+}
+.project4,
+.project3,
+.project2,
+.project1{
+    display: flex;
+    align-items: flex-start;
+}
+.project3,
+.project4{
+    display: flex;
+    height: 72px;
+    width: 530px;
+    padding: 0;
+    align-items: center;
+    justify-content: space-between;
+}
+.rite1,
+.rite2,
+.rite3{
+    height: 64px;
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+.succes1{
+    height: 125px;
+    width: 530px;
+}
+.succes2{
+    height: 165px;
+    width: 530px;
+}
+
+.project1{
+    height: 125px;
+    width: 530px;
+}
+.project2{
+    height: 165px;
+    width: 530px;
+}
+.rite3{
+    width:330px;
+}
+.rite2,
+.rite1{
+    width:450px;
+}
+
+.Popups1{
+    height:220px ;
+    width:640px ;
+}
+.Popups2{
+    height:310px ;
+    width:640px ;
+}
+.Popups3{
+    height:355px ;
+    width:640px ;
+}
+.models1{
+    height:245px ;
+    width:640px ;
+}
+.models2,
+.models3{
+    height:300px;
+    width:510px;
+}
+.models7,
+.models6,
+.models5,
+.models4{
+    width: 440px;
+}
+.models4{
+    height: 200px;
+}
+.models5,
+.models6{
+    height:245px ;
+}
+.models7{
+    height: 383px;
+    margin-left: 110px;
+}
+.models8,
+.models9{
+    width: 520px;
+}
+.models8{
+    height: 273px;
+}
+.models9{
+    height: 495px;
+}
+/* ========================img================================ */
+.models1 .moda .icon{
+    height: 56px;
+    width: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFEA9F;
+    border-radius: 6px;
+    margin-right: 24px;
+}
+.models3 .moda .icon,
+.models2 .moda .icon{
+    height: 106px;
+    width: 106px;
+    background: #FFEA9F;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+.Popups1 .icon{
+    height: 56px;
+    width: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFEA9F;
+    border-radius: 6px;
+    margin-right: 24px;
+}
+.rite3 .icon,
+.rite2 .icon,
+.rite1 .icon{
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #C4F4D0;
+    border-radius: 6px;
+    margin-left: 13px;
+}
+.succes2 .icon,
+.succes1 .icon{
+    width: 60px;
+    height: 60px;
+    background: #FFEA9F;
+    border-radius: 8px;
+    margin-right: 24px;
+}
+.models7 .model .img {
+    width: 370px;
+    height: 160px;
+}
+.models9 .modal .img {
+    width: 455px;
+    height: 190px;
+    margin-bottom: 32px;
+}
+.models9 .modal .img img,
+.models7 .model .img img{
+    width: 100%;
+    border-radius: 12px;
+}
+.models9 .modal .img img,
+.models7 .model .img img,
+.Popups1 .modal .icon img,
+.models3 .moda .icon img,
+.models2 .moda .icon img,
+.models1 .moda .icon img,
+.succes2 .icon img,
+.succes1 .icon img,
+.rite3 .icon img,
+.rite2 .icon img,
+.rite1 .icon img{
+    height: 100%;
+}
+/* ===========================close img============================= */
+.succes2 .close,
+.succes1 .close{
+    position: relative;
+    bottom: 23px;
+    right: 7px;
+    cursor: pointer;
+}
+.project3 .close,
+.project4 .close{
+    position: relative;
+    bottom: 0;
+    right: 0;
+    margin-right: 32px;
+    cursor: pointer;
+
+}
+.project2 .close,
+.project1 .close{
+    position: relative;
+    bottom: 23px;
+    left: 76px;
+    cursor: pointer;
+
+}
+.Popups3 .modal .close,
+.Popups2 .modal .close,
+.Popups1 .modal .close{
+    position: relative;
+    bottom: 23px;
+    cursor: pointer;
+
+}
+.Popups1 .modal .close{
+    left: 107px;
+}
+.Popups2 .modal .close{
+    left: 130px;
+}
+.Popups3 .modal .close{
+    left: 24px;
+}
+.models9 .modal .close,
+.models8 .modal .close,
+.models7 .model .close,
+.models6 .modal .close,
+.models5 .modal .close,
+.models4 .modal .close,
+.models3 .moda .close,
+.models2 .moda .close,
+.models1 .moda .close{
+    position: relative;
+    bottom: 23px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+
+}
+.models1 .moda .close{
+    left: 62px;
+}
+.models3 .moda .close,
+.models2 .moda .close{
+    left: 442px;
+}
+.models5 .modal .close,
+.models4 .modal .close{
+    left: 55px;
+}
+.models6 .modal .close{
+    left: 90px;
+}
+.models7 .model .close{
+    left: 13px;
+}
+.models9 .modal .close,
+.models8 .modal .close{
+    left: 14px;
+}
+.rite2 .icon2{
+    margin-left: 115px;
+    cursor: pointer;
+
+}
+.rite2 .icon2 img,
+.Popups3 .modal .close img,
+.Popups2 .modal .close img,
+.Popups1 .modal .close img,
+.models9 .modal .close img,
+.models8 .modal .close img,
+.models7 .model .close img,
+.models6 .modal .close img,
+.models5 .modal .close img,
+.models4 .modal .close img,
+.models3 .moda .close img,
+.models2 .moda .close img,
+.models1 .moda .close img,
+.project4 .close img,
+.project3 .close img,
+.project2 .close img,
+.project1 .close img,
+.succes2 .close img,
+.succes1 .close img{
+    width: 24px;
+    height: 24px;
+}
+/* ==========================text========================== */
+.models5 .modal .text,
+.models4 .modal .text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.models9 .modal .text,
+.models8 .modal .text,
+.models6 .modal .text{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.models9 .modal .text,
+.models8 .modal .text{
+    align-items: center;
+}
+.models1 .moda .text h2{
+    margin-bottom: 14px;
+    font-size: 24px;
+    width: 430px;
+}
+.models9 .modal .text h2,
+.models8 .modal .text h2,
+.models2 .moda div h2{
+    margin-bottom: 14px;
+    font-size: 24px;
+}
+.models3 .moda div h2{
+    margin-bottom: 14px;
+    font-size: 24px;
+}
+.succes2 .text h2,
+.succes1 .text h2{
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #000000;
+    width: 275px;
+}
+.succes2 .text p,
+.succes1 .text p{
+    font-size: 14px;
+    color: #2a2a2a;
+    width: 385px;
+    margin-bottom: 16px;
+}
+.succes2 .text a{
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+}
+.models9 .modal .text p,
+.models8 .modal .text p,
+.models7 .model .text p,
+.models6 .modal .text p,
+.models5 .modal .text p,
+.models4 .modal .text p,
+.models1 .moda .text p{
+    color: #646464;
+}
+.models1 .moda .text p{
+    font-size: 16px;
+    width: 385px;
+    margin-bottom: 9px;
+}
+.models6 .modal .text p,
+.models5 .modal .text p,
+.models4 .modal .text p{
+    font-size: 18px;
+}
+.models7 .model div .text p{
+    font-size: 17px;
+}
+.models7 .model div .text h2,
+.models5 .modal .text h2,
+.models4 .modal .text h2,
+.models9 .modal .text h2,
+.models8 .modal .text h2,
+.models6 .modal .text h2{
+    margin-bottom: 14px;
+    font-size: 24px;
+}
+.project3 h2,
+.project4 h2{
+    margin-left: 30px;
+    font-size: 20px;
+    color: #000000;
+    width: 275px;
+}
+.project2 .text h2,
+.project1 .text h2{
+    margin-bottom: 7px;
+    font-size: 20px;
+    color: #000000;
+    width: 275px;
+}
+.project2 .text p,
+.project1 .text p{
+    font-size: 14px;
+    color: #2a2a2a;
+    width: 385px;
+    margin-bottom: 16px;
+}
+.project2 .text a{
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+}
+.rite3 h3,
+.rite2 h3,
+.rite1 h3{
+    font-weight: 100;
+    margin-left: 13px;
+}
+.Popups1 .modal .text h2,
+.Popups1 .modal .text h2,
+.Popups1 .modal .text h2{
+    color: #000000;
+}
+.Popups2 .modal .text h2{
+    margin-bottom: 20px;
+    font-size: 20px;
+    width: 275px;
+}
+.Popups2 .modal .text h2{
+    margin-bottom: 16px;
+    font-size: 29px;
+    width:397px;
+}
+.Popups3 .modal .text h2{
+    margin-bottom: 20px;
+    font-size: 24px;
+    width:397px;
+}
+.Popups1 .modal .text p,
+.Popups1 .modal .text p,
+.Popups1 .modal .text p{
+    color: #2a2a2a;
+}
+.Popups1 .modal .text p{
+    font-size: 14px;
+    width: 385px;
+    margin-bottom: 9px;
+}
+.Popups2 .modal .text p{
+    font-size: 21px;
+    width: 441px;
+    margin-bottom: 1px;
+}
+.Popups3 .modal .text p{
+    font-size: 17px;
+    font-weight: 200;
+}
+.Popups3 .modal .text .p{
+    margin-bottom: 32px;
+}
+/* ==========================grid========================== */
+.container .div1,
+.container .div2,
+.container .div3,
+.container .div4,
+.container .div5,
+.container .div6,
+.container .div7,
+.container .div8,
+.container .div9{
+    display: grid;
+    align-items: center;
+    grid-column-gap: 30px;
+}
+.container .div1 {
+    grid-template-columns: 530px 530px;
+}
+.container .div2 {
+    grid-template-columns: 640px 640px;
+}
+.container .div3 {
+    grid-template-columns: 640px 640px;
+}
+.container .div4 {
+    grid-template-columns: 640px 640px;
+}
+.container .div5 {
+    grid-template-columns: 530px 530px;
+}
+.container .div6 {
+    grid-template-columns: 530px 530px;
+}
+.container .div7 {
+    grid-template-columns: 440px 440px;
+}
+.container .div8 {
+    grid-template-columns: 440px 440px;
+}
+.container .div9 {
+    grid-template-columns: 520px 520px;
+}
+
+/* ======================================================== */
+.Popups3 .modal,
+.Popups2 .modal,
+.Popups1 .modal {
+   display: flex;
+   margin-bottom: 20px;
+}
+.models1 .moda{
+    display: flex;
+    margin-bottom: 24px;
+}
+.Popups2 .pass{
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.models9 .modal input,
+.models8 .modal input,
+.Popups2 .actions input{
+    height: 48px;
+    width: 576px;
+    border-radius: 8px;
+    border: 1.59px solid #000;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+.models9 .modal input,
+.models8 .modal input{
+    margin-top: 32px;
+    width: 451px;
+    margin-bottom: 0px;
+}
+.models6 .checkbox-container  input,
+.models5 .checkbox-container  input{
+    display: none;
+}
+.models6 .checkbox-container,
+.models5 .checkbox-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 23px;
+}
+.models6 .checkbox-container{
+    justify-content: flex-start;
+}
+.models6 .checkbox-container .checkmark,
+.models5 .checkbox-container .checkmark{
+    width: 22px;
+    height: 22px;
+    border: 2px solid #000;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    transition: all 0.2s ease;
+}
+.models6 .checkbox-container .checkmark::after,
+.models5 .checkbox-container .checkmark::after{
+    content: "✔";
+    font-size: 14px;
+    color: white;
+    display: none;
+}
+.models6 .checkbox-container input:checked + .checkmark,
+.models5 .checkbox-container input:checked + .checkmark{
+    background: #000;
+}
+.models6 .checkbox-container input:checked + .checkmark::after,
+.models5 .checkbox-container input:checked + .checkmark::after{
+    display: block;
+}
+.models3 .moda div,
+.models2 .moda div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    bottom: 12px;
+}
+.models4 .modal,
+.models5 .modal,
+.models6 .modal,
+.models7 .model div,
+.models7 .model,
+.models8 .modal,
+.models9 .modal{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+.models8 .modal,
+.models9 .modal{
+    margin-bottom: 18px;
+}
+.models7 .model div{
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    left: 5px;
+}
+.models7 .model{
+    margin-bottom: -20px;
+}
+.models6 .modal{
+    justify-content: flex-start;
+}
+.models8 .modal div,
+.models9 .modal div{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 5px;
+}
+/* ================================================================ */
